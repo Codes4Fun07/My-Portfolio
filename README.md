@@ -17,11 +17,9 @@ A simple personal portfolio website built using HTML.
 
 ## Project Structure
 
-```
 portfolio/
 │── index.html
 │── profile.jpg
-```
 
 ## Future Improvements
 
